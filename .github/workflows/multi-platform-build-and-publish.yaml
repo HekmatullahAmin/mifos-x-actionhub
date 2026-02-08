@@ -292,29 +292,29 @@ on:
         required: true
 
       # macOS related secrets
-      keychain_password:
-        description: 'Password for the temporary signing keychain'
-        required: true
-
-      certificates_password:
-        description: 'Password used to import signing certificates to the keychain'
-        required: true
-
-      mac_app_distribution_certificate_b64:
-        description: 'Base64 App Distribution certificate (.p12) for macOS'
-        required: true
-
-      mac_installer_distribution_certificate_b64:
-        description: 'Base64 Installer Distribution certificate (.p12) for macOS'
-        required: true
-
-      mac_embedded_provision_b64:
-        description: 'Base64 embedded provisioning profile (.provisionprofile) for macOS'
-        required: true
-
-      mac_runtime_provision_b64:
-        description: 'Base64 runtime provisioning profile (.provisionprofile) for macOS'
-        required: true
+#      keychain_password:
+#        description: 'Password for the temporary signing keychain'
+#        required: true
+#
+#      certificates_password:
+#        description: 'Password used to import signing certificates to the keychain'
+#        required: true
+#
+#      mac_app_distribution_certificate_b64:
+#        description: 'Base64 App Distribution certificate (.p12) for macOS'
+#        required: true
+#
+#      mac_installer_distribution_certificate_b64:
+#        description: 'Base64 Installer Distribution certificate (.p12) for macOS'
+#        required: true
+#
+#      mac_embedded_provision_b64:
+#        description: 'Base64 embedded provisioning profile (.provisionprofile) for macOS'
+#        required: true
+#
+#      mac_runtime_provision_b64:
+#        description: 'Base64 runtime provisioning profile (.provisionprofile) for macOS'
+#        required: true
 
       # Desktop signing secrets
       windows_signing_key:
